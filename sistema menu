@@ -1,0 +1,72 @@
+import java.util.Scanner;
+
+public static void main(String[] args){
+
+    Scanner sc = new Scanner(System.in);
+
+int option;
+
+ for(int i = 0; i<100; i++){
+
+System.out.println("\n---MENU---");
+System.out.println("1 - SOMAR");
+System.out.println("2 - MULTIPLICAR");
+System.out.println("3 - SUBTRAIR");
+System.out.println("4 - DIVIDIR");
+System.out.println("5  - SAIR ");
+
+ option = sc.nextInt();
+
+
+switch (option){
+    case 1:
+        System.out.println("primeiro numero: ");
+        int a = sc.nextInt();
+        System.out.println("segundo numero: ");
+        int b = sc.nextInt();
+        System.out.println("resultado: "+ (a+b));
+        break;
+
+        case 2:
+        System.out.println("primeiro numero: ");
+        int c = sc.nextInt();
+        System.out.println("segundo numero: ");
+        int d = sc.nextInt();
+        System.out.println("resultado: "+ (c*d));
+        break;
+
+        case 3:
+        System.out.println("primeiro numero: ");
+        int e = sc.nextInt();
+        System.out.println("segundo numero: ");
+        int f = sc.nextInt();
+        System.out.println("resultado: "+ (e-f));
+        break;
+
+        case 4:
+        System.out.println("primeiro numero: ");
+        int g = sc.nextInt();
+        System.out.println("segundo numero: ");
+        int h = sc.nextInt();
+        System.out.println("resultado: "+ (g/h));
+        break;
+
+        case 5:
+            System.out.println("saindo");
+            sc.close();
+            return;
+            default:
+                System.out.println("opcao invalida");
+        break;
+
+}
+
+
+
+
+ }
+
+
+
+}
+
